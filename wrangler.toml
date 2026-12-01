@@ -1,0 +1,11 @@
+name = "bloghub"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+# 在 Cloudflare 创建 D1 后，把返回的 id 填到 database_id。
+# 本地预览不连远程库，用 wrangler d1 migrations apply --local。
+[[d1_databases]]
+binding = "DB"
+database_name = "blog-comments"
+database_id = "37fe706f-df8f-4006-ab36-79de73443a0c"
+migrations_dir = "migrations"
